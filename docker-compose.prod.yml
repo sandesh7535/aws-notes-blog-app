@@ -31,7 +31,7 @@ services:
       - DB_USER=root
       - DB_PASSWORD=secure_production_password_change_me
       - JWT_SECRET=change_to_a_random_string_immediately
-      - ALLOWED_ORIGINS=http://52.66.210.21
+      - ALLOWED_ORIGINS=http://43.205.194.187
     depends_on:
       db:
         condition: service_healthy
